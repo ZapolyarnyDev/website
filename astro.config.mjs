@@ -19,18 +19,18 @@ const legacyLogPaths = {
 };
 
 const redirects = {
-  "/blog": "/log",
-  "/research": "/log",
-  "/portfolio": "/projects",
-  "/portfolio/archive": "/projects",
-  "/portfolio/cristalix": "/projects/cristalix",
-  "/portfolio/proxyvirtualizer": "/projects/proxyvirtualizer",
-  "/portfolio/medical-appointment": "/projects/medical-appointment",
-  "/research/neuroacoustic-resonator": "/projects/neuroacoustic-resonator",
+  "/blog": "/log/",
+  "/research": "/log/",
+  "/portfolio": "/projects/",
+  "/portfolio/archive": "/projects/",
+  "/portfolio/cristalix": "/projects/cristalix/",
+  "/portfolio/proxyvirtualizer": "/projects/proxyvirtualizer/",
+  "/portfolio/medical-appointment": "/projects/medical-appointment/",
+  "/research/neuroacoustic-resonator": "/projects/neuroacoustic-resonator/",
   ...Object.fromEntries(
     Object.entries(legacyLogPaths).map(([from, slug]) => [
       from,
-      `/log/${slug}`,
+      `/log/${slug}/`,
     ]),
   ),
 };
