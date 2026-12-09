@@ -10,6 +10,9 @@ sync:
 check:
     pnpm run check
 
+lint:
+    pnpm run lint
+
 fmt:
     pnpm run lint:fix
     pnpm run format
