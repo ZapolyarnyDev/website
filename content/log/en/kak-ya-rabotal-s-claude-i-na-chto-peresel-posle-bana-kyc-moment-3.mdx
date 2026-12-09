@@ -1,0 +1,80 @@
+---
+title: "How I used Claude and what I switched to after the ban (KYC moment <3)"
+description: "My experience with Claude Code and why I went back to Codex after getting banned."
+seo:
+  title: "How I used Claude and what I switched to after the ban (KYC moment <3)"
+  description: "A firsthand look at Claude Code and Codex: how I used my allowance, how the agents handled my work, and why I went back to Codex after a ban."
+date: 2026-12-08
+type: essay
+lang: en
+tags:
+  - artificial intelligence
+  - agents
+  - development
+  - personal experience
+---
+
+## I got bored of the OpenAI ecosystem
+
+Before I tried Anthropic, I was an OpenAI ambassador: ChatGPT & Codex, the whole deal. I’ve been on Plus for almost a year. And even now, when pretty much everyone’s called these models “lazy” or “dumb,” I still find them handy for work and everyday stuff.
+
+A few months ago, though, I got bored. There’s an AI race going on and here I am, sitting in one ecosystem. So I took a look at Anthropic and its much-hyped Claude.
+
+Was I biased against Claude? Yeah, probably…
+
+> My biggest problem in life is probably that I get fixated on one thing at a time… DM me if you know how to deal with that pls!!!
+
+I decided to give Claude a poke anyway. The unknown is the garden of our delights.
+
+## Built for code, but what’s under the hood?
+
+### First impressions
+
+After a bit of research, I got a Claude Pro account! Naturally, I worked under sterile conditions, both in the browser and in Claude Code…
+
+![Your meme could go here](/images/log/videcoding-meme.webp)
+
+> this is what i thought working with Claude Code would look like after all those vibe coding memes
+
+First surprise: chat and the agent drew from the same allowance! In December, [OpenAI also started combining the ChatGPT and Codex allowances](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits). Back then, sharing an allowance sounded like a bad deal. Luckily, I was wrong!
+
+I couldn’t believe it myself, but I got more done with Claude Opus 5.5 for the same $20. The allowance went down more slowly. I ended up using Codex for assets and the occasional review, and handing everything else to Claude.
+
+### How the models actually work
+
+You’ve probably seen the [Artificial Analysis](https://artificialanalysis.ai/) benchmarks. GPT and Claude tend to be near the top, and lately Gemini’s up there too. On the job, though, GPT and Claude felt like two very different coworkers.
+
+The first figures out what you’re after and gets to work. Most of the time goes into doing the task, with a bit left for checking it. The second keeps clarifying constraints and double-checking details. While the first is already trying something, the second has this ready: “We still can’t be sure the work is done. I can put together a plan for the week :(”
+
+You can probably tell which one is Claude and which one is GPT. I actually liked GPT’s caution. It stuck closer to what I’d written. With Claude I did less by hand. It got through a lot of things quickly, roughly the way I would have done them, and I didn’t have to nudge it along as often.
+
+## And then… BANNED!
+
+Luckily, I got to use up the subscription… On day 32 with Claude, this lovely little email landed:
+
+![Anthropic’s email about the account ban](/images/log/claude-letter.webp)
+
+It felt like Claude’s identity checks got stricter around then. The email didn’t mention KYC. Anthropic cited signals of policy violations. The next account got banned too, after just two days on Pro. Appeals got me nowhere, and I didn’t feel like paying for third-party verification.
+
+## What I switched to
+
+### Codex — back to familiar ground
+
+So of course I went back to Codex. Of the tools I’ve used, it’s the most convenient replacement so far. I get where two of the common takes come from, though:
+
+1. **“The model is lazy.”** I’ve noticed it too. Sometimes GPT-6.2 wraps up before I’d call the task done. I want to try building my own evaluator on top of the [Codex App Server](https://learn.chatgpt.com/docs/app-server) so I can spell out what “done” means.
+2. **“The limits are too low.”** Plus gets me through five workdays as long as I don’t send GPT-6.2 Sol on every little search or research task. I save it for the heavier stuff.
+
+[OpenAI says](https://help.openai.com/en/articles/9624314-model-release-notes) GPT-6.2 generates fewer tokens on difficult tasks than its predecessors. Whether that has anything to do with what I call “laziness,” I don’t know. Given the choice, I’d rather spend a few extra tokens and get something I can use right away.
+
+### Antigravity — still on the list
+
+Honestly, I haven’t tried it yet. After Google’s fall model updates, I want to have a poke at their tool too. I’ll give this marvel of the AI world its own article once I have something to say.
+
+## Why Codex stuck
+
+I liked working with Claude, but I had to keep a close eye on the code (a VERY close eye!!). It could solve a task in no time and leave behind a wall of code I didn’t even want to read. Project-specific skills help here. I spell out how to edit, model, or code and what to show me at the end. And please, tell it explicitly: “Don’t reinvent the wheel.” Otherwise you’re in for a world of pain)
+
+Codex is my main tool now. And I’m dying to build my own wrapper to check whether GPT-6.2 actually saw the task through. I want to see how much it cuts down on me nudging it by hand and tearfully begging it to keep working.
+
+![Your meme could go here](/images/log/claude-cooking.webp)
